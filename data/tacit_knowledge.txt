@@ -1,0 +1,29 @@
+Clients rarely understand 2D floor plans or ceiling plans. Always use eye-level 3D perspectives to convey the actual feeling of the space, as floor plans are primarily a tool for the contractor, not the user.
+
+Water will always find a way into a building. Never rely solely on chemical sealants or caulking for waterproofing; always design physical drips, material overlaps, and gravity-based drainage planes to direct water away.
+
+To make a primary room feel grand and expansive, physically lower the ceiling height in the transition space or hallway just before it. The psychological contrast of compression and release makes the main room feel significantly larger.
+
+Direct southern sunlight in an office feels harsher and hotter than northern light. Always use deep overhangs or exterior louvers on the south facade, but leave the north face as open as structurally possible to capture soft, diffuse daylight.
+
+A perfectly rectangular room with hard parallel surfaces will always create a flutter echo. Always introduce a slight angle (even just a few degrees) to one of the walls or use absorptive acoustic materials to break the sound waves.
+
+When designing public plazas, people will rarely linger if they feel exposed. If you want people to sit and stay, give them something solid at their back, like a wall, a planter, or a dense line of trees, as humans are instinctively uncomfortable with exposed backs.
+
+Just because a steel column can technically carry the structural load at a 6-inch diameter doesn't mean it should be that thin. Often, you must bulk up a column's aesthetic cladding simply so the space feels visually safe and grounded to the occupants.
+
+The standard formula for a comfortable indoor stair is 2R + T = 24 to 25 inches (Rise and Tread). However, for monumental outdoor stairs, you must make the treads much deeper and the risers shorter, otherwise, people will naturally feel like they are tripping due to the scale of the outdoors.
+
+People tend to walk dead in the center of a corridor unless there is a visual destination or a view pulling them to the side. If you want to encourage pausing or social collision, widen corridors asymmetrically near windows.
+
+Wind doesn't just hit a tall building; it wraps around it and accelerates. Avoid placing main entrances at the extreme ground-floor corners of a high-rise, as the downdraft and corner acceleration will create an uncomfortable wind tunnel effect.
+
+Drywallers and framers are not building Swiss watches; there will always be slight misalignments on site. Always design a half-inch visual tolerance, such as a shadow gap or 'reveal', where two different materials meet (like wood paneling meeting a plaster ceiling) to hide construction imperfections.
+
+Paint colors will almost always look lighter and cooler on a wall in natural daylight than they do on a small sample chip in a hardware store. Always test a large physical swatch on-site, specifically on a wall facing a window.
+
+A successful street edge needs a rhythm of visual interest, like doors or windows, every 15 to 20 feet. Long, blank, unbroken walls kill pedestrian activity and make walking feel tedious and significantly longer than it actually is.
+
+Concrete takes time to cure and will always crack slightly as it shrinks. Specify control joints not just for structural integrity, but to dictate exactly where the cracks will happen so they look intentional and align with the geometry of the room.
+
+A space can be the exact right temperature on the thermostat, but if there is a slight air draft on the back of someone's neck, they will complain that the room is freezing. Pay closer attention to the air velocity and direction from HVAC diffusers than just the temperature setting.
