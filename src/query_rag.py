@@ -14,7 +14,7 @@ def format_docs(docs):
 
 def load_rag_chain():
     # 1. Load the database and embeddings
-    embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
+    embeddings = HuggingFaceEmbeddings(model_name="BAAI/bge-small-en-v1.5")
     db = FAISS.load_local(INDEX_DIR, embeddings, "tacit_index", allow_dangerous_deserialization=True)
     retriever = db.as_retriever(search_kwargs={"k": 2})
 

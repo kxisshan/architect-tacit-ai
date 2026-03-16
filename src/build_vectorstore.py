@@ -15,7 +15,7 @@ def build_index():
     text_splitter = CharacterTextSplitter(chunk_size=200, chunk_overlap=20)
     docs = text_splitter.split_documents(documents)
 
-    embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
+    embeddings = HuggingFaceEmbeddings(model_name="BAAI/bge-small-en-v1.5")
 
     db = FAISS.from_documents(docs, embeddings)
     db.save_local(INDEX_DIR, "tacit_index")
